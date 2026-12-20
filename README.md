@@ -1,8 +1,8 @@
 # Sunset Ridge Flight — Ring Run
 
-![make.fun bounty](https://make.fun/badge/bounty/best-flight-game-20261220-1200)
-![make.fun entry](https://make.fun/badge/entry/best-flight-game-20261220-1200/wlthqwmb-ctrl/flight-game-entry)
-![make.fun repo](https://make.fun/badge/repo/wlthqwmb-ctrl/flight-game-entry)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/wlthqwmb-ctrl/flight-game-entry/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/wlthqwmb-ctrl/flight-game-entry/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 A complete single-file flight game. Open `index.html` in a desktop browser —
 no build step, no network, no external assets. Everything (3D projection,
